@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Коты</title>
+</head>
+<body>
+
+<style>
+
+*
+{
+    box-sizing: border-box;
+}
+body
+{
+    background-color: darkorange;
+    padding: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+section
+{
+    max-width: 1000px;
+    margin: 8px -16px;
+}
+
+
+h1
+{
+    font-size: 50px;
+    word-break: break-all;
+}
+.row
+{
+    margin: auto;
+}
+
+.row,.row>.column
+{
+    padding: 8px;
+}
+
+.column
+{
+    width: 25%;
+    float: left;
+}
+
+.row:after
+{
+    content:"";
+    display: table;
+    clear: both;
+}
+
+.content
+{
+    padding: 10px;
+    background-color: rgb(147, 209, 53);
+}
+
+img{
+    width: 100%;
+}
+
+@media screen and (max-width:900px)
+{
+    .column
+    {width: 50%;}
+    h1{font-size: 30px;}
+    body{background-color: limegreen;}
+}
+@media screen and (max-width:900px)
+{
+    .column
+    {width: 100%;}
+     h1{font-size: 30px;}
+    body{background-color:yellow ;} 
+}
+
+</style>
+</body>
+
+
+    <section>
+        <h1>факты о котах</h1>
+        <hr>
+        <h2>
+            интересные факты
+        </h2>
+        <div class="row">
+
+<div class="column">
+<div class="content">
+    <a target="_blank" href="i3.jpg">
+        <img src="i3.jpg">
+    </a>
+    <h3>факт №1</h3>
+<p>Кошки — способны прыгать в 5-6 раз выше своего роста.</p>
+
+</div>
+</div>
+
+<div class="column">
+<div class="content">
+    <a target="_blank" href="12.jpg">
+        <img src="12.jpg"></a>
+
+     <h3>факт №2</h3>
+<p>Коты любят спать</p>
+</div>
+</div>
+
+
+<div class="column">
+<div class="content">
+    <a target="_blank" href="i11.jpg"> <img src="i11.jpg"></a>
+       
+
+<h3>факт №3</h3>
+<p>Коты любят играть</p>
+
+</div>
+</div>
+
+
+<div class="column">
+<div class="content">
+    <a target="_blank" href="i11.jpg">
+        <img src="i11.jpg"></a>
+
+
+<h3>факт №4</h3>
+<p>Коты очень милые</p>
+</div>
+</div>
+
+
+
+
+<div class="content">
+    <a target="_blank" href="12.jpg">
+        <img src="12.jpg"></a>
+
+
+<h3>факт №5</h3>
+<p>Коты любят играть на деревьях</p>
+
+
+
+
+
+
+
+
+         </div>
+     
+       
+    </section>
+</body>
+</html>
